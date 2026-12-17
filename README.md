@@ -30,14 +30,14 @@ Clone this repository into Juggler's extensions directory, then restart or
 reconnect Juggler:
 
 ```bash
-git clone https://github.com/james-doyle_cggithub/tinyfish-search.git \
+git clone https://github.com/james2doyle/tinyfish-search.git \
   ~/.juggler/extensions/tinyfish-search
 ```
 
 Juggler also has a command for this:
 
 ```bash
-juggler ext add github.com/james-doyle_cggithub/tinyfish-search
+juggler ext add github.com/james2doyle/tinyfish-search
 ```
 
 If your Juggler configuration lives in another directory (for example
