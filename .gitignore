@@ -1,0 +1,17 @@
+# Operating system and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs and local environment
+*.log
+.env
+.env.*
+
+# Dependencies, if tests or a build are ever added
+node_modules/
+
+# Juggler per-project local environment (not part of the extension)
+.juggler/env.local.json

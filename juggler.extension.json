@@ -1,0 +1,22 @@
+{
+  "id": "@local/tinyfish-search",
+  "name": "TinyFish Search",
+  "version": "1.0.0",
+  "author": "James Doyle",
+  "license": "MIT",
+  "engineApi": "^1.3.0",
+  "permissions": ["network.http:api.search.tinyfish.ai"],
+  "settings": [
+    {
+      "key": "api_key",
+      "type": "secret",
+      "label": "TinyFish API key",
+      "help": "Create one at https://agent.tinyfish.ai/api-keys",
+      "required": true,
+      "capability": "search-backend:tinyfish"
+    }
+  ],
+  "provides": {
+    "searchBackends": ["search-backends/*-backend.js"]
+  }
+}
